@@ -42,7 +42,7 @@ const Hero = () => {
                 I am Benedict Angelina
             </p>
             <h1 style={{
-                fontSize: 'clamp(2.5rem, 5vw, 4rem)',
+                fontSize: 'clamp(2rem, 8vw, 4rem)',
                 fontWeight: 800,
                 lineHeight: 1.1,
                 letterSpacing: '-0.05em'
@@ -51,10 +51,11 @@ const Hero = () => {
                 with Precision & Purpose.
             </h1>
             <p style={{
-                fontSize: '1.25rem',
+                fontSize: 'clamp(1rem, 3vw, 1.25rem)',
                 color: 'var(--text-muted)',
                 maxWidth: '600px',
-                margin: '0 auto'
+                margin: '0 auto',
+                padding: '0 1rem'
             }}>
                 I am a Software Engineer specializing in <strong>fullstack development (frontend and backend)</strong> and <strong>AI Integration</strong>, building robust, 
                 scalable applications that solve real-world problems.

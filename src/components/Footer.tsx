@@ -21,7 +21,9 @@ const Footer = () => {
                 </div>
                 <ul style={{
                     display: 'flex',
-                    gap: '2rem',
+                    gap: '1.5rem',
+                    flexWrap: 'wrap',
+                    justifyContent: 'center',
                     color: 'var(--text-muted)',
                     fontSize: '0.9rem'
                 }}>

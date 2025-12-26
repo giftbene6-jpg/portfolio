@@ -16,21 +16,17 @@ export default function Home() {
     <div className="container">
       <Hero />
       
-      <section id="projects" style={{ marginTop: '5rem' }}>
+      <section id="projects" style={{ marginTop: 'clamp(3rem, 10vw, 5rem)' }}>
         <h2 style={{
-          fontSize: '2rem',
+          fontSize: 'clamp(1.5rem, 5vw, 2rem)',
           fontWeight: 800,
-          marginBottom: '3rem',
+          marginBottom: '2rem',
           textAlign: 'center'
         }}>
           Featured <span style={{ color: 'var(--accent)' }}>Projects</span>
         </h2>
         
-        <div style={{
-          display: 'grid',
-          gridTemplateColumns: 'repeat(auto-fit, minmax(350px, 1fr))',
-          gap: '2rem'
-        }}>
+        <div className="responsive-grid">
           {projects.map((project, index) => (
             <div key={index} className="fade-in" style={{ animationDelay: `${index * 0.2}s` }}>
               <ProjectCard {...project} />
@@ -40,8 +36,8 @@ export default function Home() {
       </section>
 
       <section id="about" style={{ 
-        marginTop: '5rem',
-        padding: '4rem 2rem',
+        marginTop: 'clamp(3rem, 10vw, 5rem)',
+        padding: 'clamp(2rem, 5vw, 4rem) 1.5rem',
         background: 'var(--secondary)',
         borderRadius: '1.5rem'
       }}>
@@ -50,8 +46,8 @@ export default function Home() {
            margin: '0 auto',
            textAlign: 'center'
         }}>
-          <h2 style={{ fontSize: '2rem', fontWeight: 800, marginBottom: '1.5rem' }}>About Me</h2>
-          <p style={{ fontSize: '1.1rem', color: 'var(--text-muted)', lineHeight: '1.8' }}>
+          <h2 style={{ fontSize: 'clamp(1.5rem, 5vw, 2rem)', fontWeight: 800, marginBottom: '1.5rem' }}>About Me</h2>
+          <p style={{ fontSize: '1.05rem', color: 'var(--text-muted)', lineHeight: '1.7' }}>
             I am a passionate software engineer with a focus on creating elegant,
             performant, and user-centric web applications. I specialize in <strong>fullstack development</strong>, 
             building seamless experiences across <strong>frontend and backend</strong>, while integrating cutting-edge 

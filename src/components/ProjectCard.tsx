@@ -13,7 +13,7 @@ interface ProjectCardProps {
 const ProjectCard: React.FC<ProjectCardProps> = ({ title, description, link, github, tags }) => {
     return (
         <div className="glass-panel" style={{
-            padding: '2rem',
+            padding: '1.5rem',
             display: 'flex',
             flexDirection: 'column',
             gap: '1rem',
@@ -21,12 +21,12 @@ const ProjectCard: React.FC<ProjectCardProps> = ({ title, description, link, git
         }}>
             <div style={{
                 display: 'flex',
-                gap: '0.5rem',
+                gap: '0.4rem',
                 flexWrap: 'wrap'
             }}>
                 {tags.map(tag => (
                     <span key={tag} style={{
-                        fontSize: '0.7rem',
+                        fontSize: '0.65rem',
                         textTransform: 'uppercase',
                         letterSpacing: '0.05em',
                         padding: '0.2rem 0.6rem',
@@ -37,19 +37,19 @@ const ProjectCard: React.FC<ProjectCardProps> = ({ title, description, link, git
                     }}>{tag}</span>
                 ))}
             </div>
-            <h3 style={{ fontSize: '1.5rem', fontWeight: 700 }}>{title}</h3>
-            <p style={{ color: 'var(--text-muted)', fontSize: '0.95rem' }}>{description}</p>
+            <h3 style={{ fontSize: 'clamp(1.2rem, 3vw, 1.5rem)', fontWeight: 700 }}>{title}</h3>
+            <p style={{ color: 'var(--text-muted)', fontSize: '0.9rem', lineHeight: '1.5' }}>{description}</p>
             
             <div style={{
                 marginTop: 'auto',
                 display: 'flex',
-                gap: '1rem',
+                gap: '0.75rem',
                 flexWrap: 'wrap'
             }}>
                 <a href={link} target="_blank" rel="noopener noreferrer" style={{
                     flex: '1',
-                    minWidth: '140px',
-                    padding: '0.75rem 1.5rem',
+                    minWidth: '120px',
+                    padding: '0.6rem 1rem',
                     background: 'var(--accent)',
                     color: 'white',
                     fontWeight: 600,
@@ -57,8 +57,9 @@ const ProjectCard: React.FC<ProjectCardProps> = ({ title, description, link, git
                     display: 'flex',
                     alignItems: 'center',
                     justifyContent: 'center',
-                    gap: '0.5rem',
+                    gap: '0.4rem',
                     textDecoration: 'none',
+                    fontSize: '0.85rem',
                     transition: 'all 0.3s ease',
                     border: '2px solid var(--accent)'
                 }}
@@ -76,8 +77,8 @@ const ProjectCard: React.FC<ProjectCardProps> = ({ title, description, link, git
                 {github && (
                     <a href={github} target="_blank" rel="noopener noreferrer" style={{
                         flex: '1',
-                        minWidth: '140px',
-                        padding: '0.75rem 1.5rem',
+                        minWidth: '120px',
+                        padding: '0.6rem 1rem',
                         background: 'transparent',
                         color: 'var(--accent)',
                         fontWeight: 600,
@@ -85,8 +86,9 @@ const ProjectCard: React.FC<ProjectCardProps> = ({ title, description, link, git
                         display: 'flex',
                         alignItems: 'center',
                         justifyContent: 'center',
-                        gap: '0.5rem',
+                        gap: '0.4rem',
                         textDecoration: 'none',
+                        fontSize: '0.85rem',
                         transition: 'all 0.3s ease',
                         border: '2px solid var(--accent)'
                     }}
@@ -102,7 +104,7 @@ const ProjectCard: React.FC<ProjectCardProps> = ({ title, description, link, git
                         e.currentTarget.style.transform = 'translateY(0)';
                         e.currentTarget.style.boxShadow = 'none';
                     }}>
-                        <span>⚡</span> Source Code
+                        <span>⚡</span> Source
                     </a>
                 )}
             </div>
