@@ -81,7 +81,7 @@ const Header = () => {
           </li>
           <li>
                 <a 
-                    href="https://wa.me/2348121787977?text=Hello%20Benedict!%20I'm%20reaching%20out%20from%20your%20portfolio.%20I'm%20interested%20in%20your%20AI%20automation%20and%20software%20engineering%20services.%20Let's%20chat!" 
+                    href="https://wa.me/2348121787977?text=Hello%20Benedict!%20I'm%20reaching%20out%20from%20your%20portfolio.%20I'm%20interested%20in%20your%20front-end%20web%20development%20services.%20Let's%20chat!" 
                     target="_blank" 
                     rel="noopener noreferrer"
                     onClick={() => setNavVisible(false)}

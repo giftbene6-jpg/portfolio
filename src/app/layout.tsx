@@ -15,8 +15,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Professional Portfolio | Software Engineer",
-  description: "A showcase of high-quality software engineering projects and technical expertise.",
+  title: "Benedict Angelina | Front-End Web Developer",
+  description: "A showcase of modern, responsive front-end web development projects and technical expertise.",
 };
 
 export default function RootLayout({

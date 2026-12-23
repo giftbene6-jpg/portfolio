@@ -27,7 +27,7 @@ const Hero = () => {
                         width: '100%',
                         height: '100%',
                         objectFit: 'cover',
-                        objectPosition: 'top'
+                        objectPosition: '50% 85%'
                     }}
                 />
             </div>
@@ -42,10 +42,11 @@ const Hero = () => {
                 I am Benedict Angelina
             </p>
             <h1 style={{
-                fontSize: 'clamp(2rem, 8vw, 4rem)',
-                fontWeight: 800,
-                lineHeight: 1.1,
-                letterSpacing: '-0.05em'
+                fontFamily: 'Arial, Helvetica, sans-serif',
+                fontSize: 'clamp(1.75rem, 5vw, 3rem)',
+                fontWeight: 400,
+                lineHeight: 1.3,
+                letterSpacing: 'normal'
             }}>
                 Crafting <span style={{ color: 'var(--accent)' }}>Digital Experiences</span><br />
                 with Precision & Purpose.
@@ -57,8 +58,8 @@ const Hero = () => {
                 margin: '0 auto',
                 padding: '0 1rem'
             }}>
-                I am a Software Engineer specializing in <strong>fullstack development (frontend and backend)</strong> and <strong>AI Integration</strong>, building robust, 
-                scalable applications that solve real-world problems.
+                I am a Web Developer specializing in <strong>front-end development</strong>, building responsive, 
+                accessible, and engaging web applications with modern UI craft.
             </p>
             <div style={{
                 marginTop: '1rem',

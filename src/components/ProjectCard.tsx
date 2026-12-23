@@ -14,6 +14,7 @@ const ProjectCard: React.FC<ProjectCardProps> = ({ title, description, link, git
     return (
         <div className="glass-panel" style={{
             padding: '1.5rem',
+            height: '100%',
             display: 'flex',
             flexDirection: 'column',
             gap: '1rem',

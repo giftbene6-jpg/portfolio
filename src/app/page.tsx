@@ -4,6 +4,13 @@ import ProjectCard from "@/components/ProjectCard";
 export default function Home() {
   const projects = [
     {
+      title: "Ensure Services - Tech & Hardware Store",
+      description: "A modern tech and office supplies e-commerce storefront featuring authentic iPhones, HP & Lenovo laptops, and Canon & HP printers, complete with video showcases, search, cart drawer, Paystack checkout with automatic receipts sent to the signed-in user's email, and an admin dashboard.",
+      link: "https://ensure-blond.vercel.app",
+      github: "https://github.com/giftbene6-jpg/Ensure",
+      tags: ["Next.js", "TypeScript", "Tailwind CSS", "Firebase", "Paystack"]
+    },
+    {
       title: "IFYBEST - Luxury Store",
       description: "A premium luxury e-commerce platform featuring elegant design, seamless shopping experience, and modern UI. Built with Next.js, Sanity CMS, and integrated payment solutions.",
       link: "https://ifybest-buikech.vercel.app",
@@ -48,10 +55,9 @@ export default function Home() {
         }}>
           <h2 style={{ fontSize: 'clamp(1.5rem, 5vw, 2rem)', fontWeight: 800, marginBottom: '1.5rem' }}>About Me</h2>
           <p style={{ fontSize: '1.05rem', color: 'var(--text-muted)', lineHeight: '1.7' }}>
-            I am a passionate software engineer with a focus on creating elegant,
-            performant, and user-centric web applications. I specialize in <strong>fullstack development</strong>, 
-            building seamless experiences across <strong>frontend and backend</strong>, while integrating cutting-edge 
-            <strong> AI solutions</strong> to enhance functionality and user experience.
+            I am a passionate web developer specializing in <strong>front-end development</strong>, with a focus on creating elegant,
+            responsive, and user-centric web applications. I care about clean interfaces, smooth interactions, and
+            fast, accessible experiences that feel great on every screen.
           </p>
         </div>
       </section>
